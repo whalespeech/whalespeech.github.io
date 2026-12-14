@@ -3,6 +3,11 @@ hr {
   margin-bottom: 20px;
 }
 
+/*trying something*/
+body {
+  background-color: "#F3E8C8";
+}
+
 /* Post navigation links */
 .post_navi {
   display: flex;
