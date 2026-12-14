@@ -3,14 +3,21 @@
 @import "minima";
 
 a {
-  color: #3A7CA5;
+  color: #A5243D;
 }
 
 a:visited {
-  color: #3A7CA5;
+  color: #A5243D;
 }
 
 a:hover {
-  color: #A5243D;
+  color: #C2596E;
   text-decoration: none;
+}
+
+.site-header {
+    border-top: 5px solid #B3AC98;
+    border-bottom: 1px solid #B3AC98;
+    min-height: 55.95px;
+    position: relative;
 }
