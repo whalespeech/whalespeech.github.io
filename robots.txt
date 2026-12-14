@@ -1,0 +1,25 @@
+# Block scraping lol
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Bytespider
+User-agent: FacebookBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Diffbot
+User-agent: Omgilibot
+Disallow: /
+
+# Allow search engines
+User-agent: *
+Allow: /
+
+# Point search engines to sitemap
+Sitemap: https://whalespeech.github.io/sitemap.xml
